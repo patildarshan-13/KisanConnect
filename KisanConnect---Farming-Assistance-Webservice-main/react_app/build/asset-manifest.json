@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.c5edcfb4.css",
+    "main.js": "/static/js/main.b530f727.js",
+    "static/media/KisanConnectimage.jpg": "/static/media/KisanConnectimage.e3b7a12804e279136f5c.jpg",
+    "index.html": "/index.html",
+    "main.c5edcfb4.css.map": "/static/css/main.c5edcfb4.css.map",
+    "main.b530f727.js.map": "/static/js/main.b530f727.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c5edcfb4.css",
+    "static/js/main.b530f727.js"
+  ]
+}

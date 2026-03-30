@@ -1,0 +1,122 @@
+.form-page {
+  padding: 40px 0;
+  background:
+    radial-gradient(900px circle at 10% 0%, rgba(46, 125, 50, 0.12), transparent 40%),
+    radial-gradient(900px circle at 90% 10%, rgba(100, 149, 237, 0.14), transparent 35%),
+    #f8f9fa;
+  min-height: 80vh;
+}
+
+.recommendation-form {
+  background: rgba(255, 255, 255, 0.94);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 20px 55px rgba(2, 6, 23, 0.08);
+  max-width: 800px;
+  margin: 30px auto;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+.recommendation-form h1 {
+  margin: 0 0 6px 0;
+  font-size: 1.9rem;
+  letter-spacing: -0.02em;
+  color: #0b1220;
+}
+
+.recommendation-form p {
+  margin: 0 0 22px 0;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.form-page .container > h1 {
+  margin: 0 0 6px 0;
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+  color: #0b1220;
+  font-weight: 950;
+}
+
+.form-page .container > p {
+  margin: 0 0 24px 0;
+  color: #64748b;
+  font-weight: 700;
+  max-width: 720px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 800;
+  color: #334155;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  border-radius: 12px;
+  font-size: 16px;
+  transition: border-color 0.2s;
+  box-sizing: border-box;
+  background: #ffffff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: rgba(46, 125, 50, 0.95);
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(46, 125, 50, 0.12);
+}
+
+.result-card {
+  background: rgba(37, 99, 235, 0.10);
+  border-left: 6px solid #2563eb;
+  padding: 18px 20px;
+  margin: 26px auto 0 auto;
+  max-width: 800px;
+  border-radius: 16px;
+  border: 1px solid rgba(37, 99, 235, 0.18);
+}
+
+.result-card.success {
+  background: rgba(40, 167, 69, 0.12);
+  border-left-color: #28a745;
+  color: #155724;
+  border: 1px solid rgba(40, 167, 69, 0.2);
+}
+
+.result-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0b1220;
+  margin-top: 10px;
+}
+
+.error-message {
+  background: rgba(220, 38, 38, 0.10);
+  color: #b91c1c;
+  padding: 14px 16px;
+  border-radius: 14px;
+  margin-top: 18px;
+  text-align: center;
+  border: 1px solid rgba(220, 38, 38, 0.18);
+  font-weight: 800;
+}

@@ -1,0 +1,16 @@
+# React Frontend Setup Requirements
+
+1. Install Node.js (version 14 or higher)
+2. npm install -g create-react-app (optional, for new projects)
+3. cd react_app
+4. npm install
+5. npm start (for development)
+6. npm run build (for production)
+
+# Additional packages already included:
+# - react-router-dom
+# - axios
+# - js-cookie
+
+# On Windows, if you encounter execution policy errors:
+# Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Unrestricted -Force
